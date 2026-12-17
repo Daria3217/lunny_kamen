@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="aCk4ahvJFSmblMc67hrD">
+    <mxGraphModel dx="683" dy="831" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OoHcKyts05qaEfsS9XPE-19" edge="1" parent="1" source="OoHcKyts05qaEfsS9XPE-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="OoHcKyts05qaEfsS9XPE-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-20" edge="1" parent="1" source="OoHcKyts05qaEfsS9XPE-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="OoHcKyts05qaEfsS9XPE-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;models&lt;/div&gt;&lt;div&gt;----&lt;/div&gt;&lt;div&gt;id (PK)&lt;/div&gt;&lt;div&gt;article&lt;/div&gt;&lt;div&gt;name&lt;/div&gt;&lt;div&gt;category_id (FK)&lt;/div&gt;&lt;div&gt;manufacturer_id (FK)&lt;/div&gt;&lt;div&gt;composition&lt;/div&gt;&lt;div&gt;description&lt;/div&gt;&lt;div&gt;price&lt;/div&gt;&lt;div&gt;photo&lt;/div&gt;" vertex="1">
+          <mxGeometry height="166" width="121" x="238" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;categories&lt;/div&gt;&lt;div&gt;----&lt;/div&gt;&lt;div&gt;id (PK)&lt;/div&gt;&lt;div&gt;name&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="121" x="52" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;manufacturers&lt;/div&gt;&lt;div&gt;----&lt;/div&gt;&lt;div&gt;id (PK)&lt;/div&gt;&lt;div&gt;name&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="145" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;sizes&lt;/div&gt;&lt;div&gt;----&lt;/div&gt;&lt;div&gt;id (PK)&lt;/div&gt;&lt;div&gt;value&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="423" y="449" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-21" edge="1" parent="1" source="OoHcKyts05qaEfsS9XPE-14" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="OoHcKyts05qaEfsS9XPE-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-22" edge="1" parent="1" source="OoHcKyts05qaEfsS9XPE-14" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="OoHcKyts05qaEfsS9XPE-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;stock&lt;/div&gt;&lt;div&gt;----&lt;/div&gt;&lt;div&gt;model_id (PK, FK)&lt;/div&gt;&lt;div&gt;size_id (PK, FK)&lt;/div&gt;&lt;div&gt;quantity&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="568" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;users&lt;/div&gt;&lt;div&gt;----&lt;/div&gt;&lt;div&gt;id (PK)&lt;/div&gt;&lt;div&gt;full_name&lt;/div&gt;&lt;div&gt;login&lt;/div&gt;&lt;div&gt;role&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="120" x="63" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-23" edge="1" parent="1" source="OoHcKyts05qaEfsS9XPE-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="OoHcKyts05qaEfsS9XPE-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;orders&lt;/div&gt;&lt;div&gt;----&lt;/div&gt;&lt;div&gt;id (PK)&lt;/div&gt;&lt;div&gt;number&lt;/div&gt;&lt;div&gt;order_date&lt;/div&gt;&lt;div&gt;user_id (FK)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="86" width="120" x="303" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-24" edge="1" parent="1" source="OoHcKyts05qaEfsS9XPE-17" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="OoHcKyts05qaEfsS9XPE-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-25" edge="1" parent="1" source="OoHcKyts05qaEfsS9XPE-17" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="OoHcKyts05qaEfsS9XPE-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-26" edge="1" parent="1" source="OoHcKyts05qaEfsS9XPE-17" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="OoHcKyts05qaEfsS9XPE-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OoHcKyts05qaEfsS9XPE-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;order_items&lt;/div&gt;&lt;div&gt;----&lt;/div&gt;&lt;div&gt;order_id (PK, FK)&lt;/div&gt;&lt;div&gt;model_id (FK)&lt;/div&gt;&lt;div&gt;size_id (FK)&lt;/div&gt;&lt;div&gt;quantity&lt;/div&gt;&lt;div&gt;price&lt;/div&gt;" vertex="1">
+          <mxGeometry height="126" width="121" x="413" y="37" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
